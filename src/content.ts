@@ -11,11 +11,9 @@ export type Text = string | Draft;
 export const profile = {
   name: "Jared Rodriguez",
   role: "Software Developer",
-  tagline: draft(
-    "Computer science graduate who likes building things end to end: from the database and the API to the pixels and the game feel.",
-  ),
-  location: draft("Utah, USA"),
-  contactNote: draft("I'm open to internships and junior developer roles. The best way to reach me:"),
+  tagline: "Computer science graduate who likes building things end to end: from the database and the API to the pixels and the game feel.",
+  location: "Utah, USA",
+  contactNote: "I'm looking for junior and entry-level software developer roles. The best way to reach me:",
   links: {
     github: "https://github.com/jarod4li",
     // Fill these in to show them; empty strings are hidden.
@@ -26,12 +24,8 @@ export const profile = {
 };
 
 export const about: Text[] = [
-  draft(
-    "I'm a computer science graduate who learns best by shipping. My coursework at BYU covered software design and client/server systems, and I keep going after the assignment is done: moving a project to new infrastructure, hunting down the bugs the tests missed, or writing the docs I'd want to read.",
-  ),
-  draft(
-    "Lately I've been working with serverless and edge platforms (AWS Lambda, Cloudflare Workers) and with Unity for games. I care about clean architecture, real tests, and software that's pleasant to use.",
-  ),
+  "I'm a computer science graduate who learns best by shipping. My coursework at BYU covered software design and client/server systems, and I keep going after the assignment is done: moving a project to new infrastructure, hunting down the bugs the tests missed, or writing the docs I'd want to read.",
+  "Lately I've been working with serverless and edge platforms (AWS Lambda, Cloudflare Workers) and with Unity for games. I care about clean architecture, real tests, and software that's pleasant to use.",
 ];
 
 export type Project = {
@@ -97,13 +91,11 @@ export const projects: Project[] = [
     id: "game",
     title: draft("Tower game (name TBD)"),
     kicker: "Game dev · Unity 6 · Mobile",
-    summary: draft(
-      "A hyper-casual mobile game built in Unity 6: climb a rotating tower of stairs, dodge obstacles, and chase a high score, with visual effects synced to the music.",
-    ),
+    summary: "A hyper-casual mobile game built in Unity 6: climb a rotating tower of stairs, dodge obstacles, and chase a high score, with visual effects synced to the music.",
     highlights: [
-      draft("Character and tower selection, achievements, and best-score tracking"),
-      draft("Game feel: squash-and-stretch, haptics, and effects synced to the music beat"),
-      draft("Weather, fog, sky presets, and stylized water for distinct stage looks"),
+      "Character and tower selection, achievements, and best-score tracking",
+      "Game feel: squash-and-stretch, haptics, and effects synced to the music beat",
+      "Weather, fog, sky presets, and stylized water for distinct stage looks",
     ],
     tech: ["Unity 6", "C#", "Mobile"],
     links: [],
