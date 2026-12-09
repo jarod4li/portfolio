@@ -12,7 +12,7 @@ export const profile = {
   name: "Jared Rodriguez",
   role: "Software Developer",
   tagline: draft(
-    "Computer science student who likes building things end to end: from the database and the API to the pixels and the game feel.",
+    "Computer science graduate who likes building things end to end: from the database and the API to the pixels and the game feel.",
   ),
   location: draft("Utah, USA"),
   contactNote: draft("I'm open to internships and junior developer roles. The best way to reach me:"),
@@ -27,7 +27,7 @@ export const profile = {
 
 export const about: Text[] = [
   draft(
-    "I'm a computer science student who learns best by shipping. My coursework at BYU covered software design and client/server systems, and I keep going after the assignment is done: moving a project to new infrastructure, hunting down the bugs the tests missed, or writing the docs I'd want to read.",
+    "I'm a computer science graduate who learns best by shipping. My coursework at BYU covered software design and client/server systems, and I keep going after the assignment is done: moving a project to new infrastructure, hunting down the bugs the tests missed, or writing the docs I'd want to read.",
   ),
   draft(
     "Lately I've been working with serverless and edge platforms (AWS Lambda, Cloudflare Workers) and with Unity for games. I care about clean architecture, real tests, and software that's pleasant to use.",
