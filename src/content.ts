@@ -17,7 +17,7 @@ export const profile = {
   links: {
     github: "https://github.com/jarod4li",
     // Fill these in to show them; empty strings are hidden.
-    linkedin: "",
+    linkedin: "https://www.linkedin.com/in/jared-rodriguez-8690a334b/",
     email: "",
     resume: "",
   },
