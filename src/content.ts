@@ -36,6 +36,8 @@ export type Project = {
   highlights: Text[];
   tech: string[];
   links: { label: string; href: string; primary?: boolean }[];
+  /** Optional video shown at the top of the card instead of the drawn illustration. */
+  video?: { src: string; poster: string; label: string };
 };
 
 export const projects: Project[] = [
@@ -98,7 +100,12 @@ export const projects: Project[] = [
       "Weather, fog, sky presets, and stylized water for distinct stage looks",
     ],
     tech: ["Unity 6", "C#", "Mobile"],
-    links: [],
+    links: [{ label: "Watch trailer", href: "/media/tootwisted-trailer.mp4", primary: true }],
+    video: {
+      src: "/media/tootwisted-trailer.mp4",
+      poster: "/media/tootwisted-poster.jpg",
+      label: "TooTwisted gameplay trailer",
+    },
   },
 ];
 

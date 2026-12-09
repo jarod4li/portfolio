@@ -59,7 +59,20 @@ export default function App() {
           <div className="projects">
             {projects.map((p) => (
               <article key={p.id} className="project">
-                <ProjectArt id={p.id} />
+                {p.video ? (
+                  <div className="art art-video">
+                    <video
+                      src={p.video.src}
+                      poster={p.video.poster}
+                      aria-label={p.video.label}
+                      controls
+                      playsInline
+                      preload="none"
+                    />
+                  </div>
+                ) : (
+                  <ProjectArt id={p.id} />
+                )}
                 <div className="body">
                   <p className="kicker">{p.kicker}</p>
                   <h3>
