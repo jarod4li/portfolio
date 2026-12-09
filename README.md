@@ -2,6 +2,8 @@
 
 Jared Rodriguez's developer portfolio: a single-page site built with **React 18 + TypeScript + Vite** and hosted on **Cloudflare**.
 
+**Live:** https://portfolio.jarod4li.workers.dev
+
 ## Editing content
 
 All of the text (profile, about, projects, skills) lives in [`src/content.ts`](src/content.ts), so editing it never means touching layout code.
@@ -16,6 +18,7 @@ Contact links (`linkedin`, `email`, `resume`) are hidden while they're empty str
 npm install
 npm run dev        # http://localhost:5173
 npm run build      # typecheck + production build to dist/
+npm run deploy     # build + deploy to Cloudflare (needs `npx wrangler login`)
 ```
 
 ## Structure
