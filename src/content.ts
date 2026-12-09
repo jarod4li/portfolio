@@ -89,7 +89,7 @@ export const projects: Project[] = [
   },
   {
     id: "game",
-    title: draft("Tower game (name TBD)"),
+    title: "TooTwisted",
     kicker: "Game dev · Unity 6 · Mobile",
     summary: "A hyper-casual mobile game built in Unity 6: climb a rotating tower of stairs, dodge obstacles, and chase a high score, with visual effects synced to the music.",
     highlights: [
